@@ -1,21 +1,88 @@
-hello my name is [<built-in method upper of str object at 0x0000022D6D1E1E70>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E1D30>][<built-in method upper of str object at 0x0000022D6CF502B0>]hekhekllos[<built-in method upper of str object at 0x0000022D6D1E20F0>][<built-in method upper of str object at 0x0000022D6D1E2170>][<built-in method upper of str object at 0x0000022D6D1E2070>][<built-in method upper of str object at 0x0000022D6D1E1FB0>][<built-in method upper of str object at 0x0000022D6D1E2030>][<built-in method upper of str object at 0x0000022D6D1E1E30>][<built-in method upper of str object at 0x0000022D6D1E2170>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E21B0>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E2170>]
+2025-01-24 15:38:55 - 
+Active Windows : log.txt - Keylogger - Visual Studio Code
+2025-01-24 15:38:55 - [SHIFT]
+2025-01-24 15:38:55 - h
+2025-01-24 15:38:56 - e
+2025-01-24 15:39:07 - 
+Active Windows : New Tab - Google Chrome
+2025-01-24 15:39:07 - h
+2025-01-24 15:39:07 - e
+2025-01-24 15:39:07 - l
+2025-01-24 15:39:25 - 
+Active Windows : main.py - Keylogger - Visual Studio Code
+2025-01-24 15:39:25 - [BACKSPACE]
+2025-01-24 15:39:27 - F
+2025-01-24 15:39:27 - [ALT]
+2025-01-24 15:39:27 - [SHIFT]
+2025-01-24 15:39:30 - 
+Active Windows : Visual Studio Code
+2025-01-24 15:39:30 - F
+2025-01-24 15:39:30 - [ALT]
+2025-01-24 15:39:30 - [SHIFT]
+2025-01-24 15:39:44 - 
+Active Windows : main.py - Keylogger - Visual Studio Code
+2025-01-24 15:39:44 - F
+2025-01-24 15:39:44 - [ALT]
+2025-01-24 15:39:44 - [SHIFT]
+2025-01-24 15:39:47 - {
+2025-01-24 15:39:48 - P
+2025-01-24 15:39:48 - [ALT]
+2025-01-24 15:39:48 - [SHIFT]
+2025-01-24 15:39:49 - P
+2025-01-24 15:39:49 - [ALT]
+2025-01-24 15:39:49 - [SHIFT]
+2025-01-24 15:39:53 - F
+2025-01-24 15:39:53 - [ALT]
+2025-01-24 15:39:53 - [SHIFT]
+2025-01-24 15:39:54 - [ALT]
+2025-01-24 15:39:54 - F
+2025-01-24 15:39:54 - [SHIFT]
+2025-01-24 15:39:56 - [SHIFT]
+2025-01-24 15:39:57 - [ALT]
+2025-01-24 15:39:58 - 
+Active Windows : Visual Studio Code
+2025-01-24 15:39:58 - F
+2025-01-24 15:39:59 - [ALT]
+2025-01-24 15:39:59 - [SHIFT]
+2025-01-24 15:40:04 - 
+Active Windows : main.py - Keylogger - Visual Studio Code
+2025-01-24 15:40:04 - f
+2025-01-24 15:40:05 - o
+2025-01-24 15:40:07 - r
+2025-01-24 15:40:08 - [BACKSPACE]
+2025-01-24 15:40:25 - f
+2025-01-24 15:40:25 - o
+2025-01-24 15:40:25 - r
+2025-01-24 15:40:26 - m
+2025-01-24 15:40:26 - a
+2025-01-24 15:40:28 - [DOWN]
+2025-01-24 15:40:28 - [DOWN]
+2025-01-24 15:40:29 - [DOWN]
+2025-01-24 15:40:30 - 
 [Enter]
-backspaceel
-[Enter]
- key == "[<built-in method upper of str object at 0x0000022D6D1E24B0>]ctrls[<built-in method upper of str object at 0x0000022D6D1E26F0>][<built-in method upper of str object at 0x0000022D6D1E2430>]:[<built-in method upper of str object at 0x0000022D6D1E2870>]
-[Enter]
-key == ""[<built-in method upper of str object at 0x0000022D6D1E2670>][<built-in method upper of str object at 0x0000022D6D1E2870>]{}[<built-in method upper of str object at 0x0000022D6D1E2AF0>]backspacebackspace[CTR:L[<built-in method upper of str object at 0x0000022D6D1E2D30>]backspaces[<built-in method upper of str object at 0x0000022D6D1E27F0>][<built-in method upper of str object at 0x0000022D6D1E2A30>][<built-in method upper of str object at 0x0000022D6D1E2930>][<built-in method upper of str object at 0x0000022D6D1E2C30>][<built-in method upper of str object at 0x0000022D6D1E2BF0>]
-[Enter]
-[<built-in method upper of str object at 0x0000022D6D1E2BF0>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E2D30>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E2A30>][<built-in method upper of str object at 0x0000022D6CF502B0>]kybackspacebackspaceebackspacebackspacekeylogger cbackspacecontorl key 
-[Enter]
-if i click ctrl then how to kno backspacew in ctrlk backspacebackspace is pressed 
-[Enter]
-[<built-in method upper of str object at 0x0000022D6D1E2FB0>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E30B0>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E3070>][<built-in method upper of str object at 0x0000022D6CF502B0>]c[<built-in method upper of str object at 0x0000022D6D1E31B0>][<built-in method upper of str object at 0x0000022D6D1E30F0>][<built-in method upper of str object at 0x0000022D6CF502B0>]it is rigt ?[<built-in method upper of str object at 0x0000022D6D1E3270>] v[<built-in method upper of str object at 0x0000022D6D1E3330>]
-[Enter]
-[<built-in method upper of str object at 0x0000022D6D1E3330>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E2FB0>][<built-in method upper of str object at 0x0000022D6CF502B0>][<built-in method upper of str object at 0x0000022D6D1E3170>][<built-in method upper of str object at 0x0000022D6CF502B0>]backspaces[<built-in method upper of str object at 0x0000022D6D1E32F0>]afdnnsdnf
-[Enter]
-[<built-in method upper of str object at 0x0000022D6D1E35F0>][<built-in method upper of str object at 0x0000022D6D1E34F0>][CTRL][CTRL][<built-in method upper of str object at 0x000002535A301AF0>][<built-in method upper of str object at 0x000002535A0706B0>][<built-in method upper of str object at 0x000002535A301AB0>][<built-in method upper of str object at 0x000002535A0706B0>][<built-in method upper of str object at 0x000002535A301930>][<built-in method upper of str object at 0x000002535A0706B0>][<built-in method upper of str object at 0x000002535A301AB0>][<built-in method upper of str object at 0x000002535A0706B0>]ssss[CTRL]sssss[CTRL]S[<built-in method upper of str object at 0x000002535A301D30>]imple [<built-in method upper of str object at 0x000002535A3022B0>]keyklobackspacebackspacebackspaceloggerc[CTRL]c[CTRL]v[CTRL]
-[Enter]
-done next ?[<built-in method upper of str object at 0x000002535A302D70>]
-[Enter]
-[<built-in method upper of str object at 0x000002535A302D70>][<built-in method upper of str object at 0x000002535A0706B0>]
+
+2025-01-24 15:40:34 - a
+2025-01-24 15:40:34 - [CTRL]
+2025-01-24 15:40:39 - s
+2025-01-24 15:40:39 - [CTRL]
+2025-01-24 15:40:40 - s
+2025-01-24 15:40:40 - [CTRL]
+2025-01-24 15:40:44 - [SHIFT]
+2025-01-24 15:40:44 - a
+2025-01-24 15:40:44 - c
+2025-01-24 15:40:44 - r
+2025-01-24 15:40:45 - [BACKSPACE]
+2025-01-24 15:40:45 - t
+2025-01-24 15:40:45 - i
+2025-01-24 15:40:45 - v
+2025-01-24 15:40:45 - e
+2025-01-24 15:40:46 -  
+2025-01-24 15:40:46 - W
+2025-01-24 15:40:46 - [SHIFT]
+2025-01-24 15:40:46 - i
+2025-01-24 15:40:46 - n
+2025-01-24 15:40:47 - d
+2025-01-24 15:40:47 - o
+2025-01-24 15:40:48 - w
+2025-01-24 15:40:48 - s
+2025-01-24 15:40:49 - [BACKSPACE]
